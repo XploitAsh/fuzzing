@@ -1,0 +1,22 @@
+# Temporary archives and downloads
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Binaries
+kr
+uff
+*.exe
+
+# Logs and environment
+.env
+.env.*
+*.log
+*.tmp
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
